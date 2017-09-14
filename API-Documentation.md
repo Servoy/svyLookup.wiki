@@ -21,23 +21,13 @@
 
 
 * [Lookup](#Lookup)
-    * _inner_
-        * [~fields](#Lookup..fields) : [<code>Array.&lt;LookupField&gt;</code>](#LookupField)
-    * _instance_
-        * [.addField(dataProvider)](#Lookup+addField) ⇒ [<code>LookupField</code>](#LookupField)
-        * [.getDataSource()](#Lookup+getDataSource) ⇒ <code>String</code>
-        * [.getField(index)](#Lookup+getField) ⇒ [<code>LookupField</code>](#LookupField)
-        * [.getFieldCount()](#Lookup+getFieldCount) ⇒ <code>Number</code>
-        * [.removeField(index)](#Lookup+removeField)
-        * [.showPopUp(callback, target, [width], [height], [initialValue])](#Lookup+showPopUp)
+    * [.addField(dataProvider)](#Lookup+addField) ⇒ [<code>LookupField</code>](#LookupField)
+    * [.getDataSource()](#Lookup+getDataSource) ⇒ <code>String</code>
+    * [.getField(index)](#Lookup+getField) ⇒ [<code>LookupField</code>](#LookupField)
+    * [.getFieldCount()](#Lookup+getFieldCount) ⇒ <code>Number</code>
+    * [.removeField(index)](#Lookup+removeField)
+    * [.showPopUp(callback, target, [width], [height], [initialValue])](#Lookup+showPopUp)
     * [new Lookup(datasource)](#new_Lookup_new)
-
-
-* * *
-
-<a name="Lookup..fields"></a>
-
-### Lookup~fields : [<code>Array.&lt;LookupField&gt;</code>](#LookupField)
 
 
 * * *
