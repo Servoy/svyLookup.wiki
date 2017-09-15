@@ -5,6 +5,8 @@ It is similar to a type-ahead field, but allows for an extended UI, searching an
 
 This module provides an out-of-the-box grid implementation, but is also extensible to allow for other UI types
 
+This **[quick screencast](https://www.screencast.com/t/fxtRsOho)** shows the example
+
 ## Example
 
 ![Example Look-Up](https://content.screencast.com/users/sean-t-devlin/folders/Jing/media/79ddee0c-e68e-43dd-bd36-d18f21812ea5/2017-09-15_1025.png)
