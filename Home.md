@@ -11,9 +11,15 @@ This **[quick screencast](https://www.screencast.com/t/fxtRsOho)** shows the exa
 
 ![Example Look-Up](https://content.screencast.com/users/sean-t-devlin/folders/Jing/media/79ddee0c-e68e-43dd-bd36-d18f21812ea5/2017-09-15_1025.png)
 
-`
- 
-    // create lookup object
+## Example Usage
+
+It takes just a few lines of code to configure and show a robust lookup component.
+The selected record can be handled in a callback.
+
+### Show Lookup
+
+```
+       // create lookup object
 	var lookupObj = scopes.svyLookup.createLookup(datasources.db.example_data.products.getDataSource());
 	
 	// add fields
@@ -38,5 +44,14 @@ This **[quick screencast](https://www.screencast.com/t/fxtRsOho)** shows the exa
 	// show pop-up
 	var component = elements.productID;
 	var initialValue = application.getValueListDisplayValue(elements.productID.getValueListName(),selectedProductID);
-	lookupObj.showPopUp(onSelect,component,null,null,initialValue);`
+	lookupObj.showPopUp(onSelect,component,null,null,initialValue);
+```
 
+### Handle selection in callback
+```
+	function onSelect(record){
+		if(record){
+			selectedProductID = record.productid
+		}
+	}
+```
