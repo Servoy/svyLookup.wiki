@@ -135,17 +135,11 @@ Shows the lookup
     * [.getValueListName()](#LookupField+getValueListName) ⇒ <code>String</code>
     * [.isSearchable()](#LookupField+isSearchable) ⇒ <code>Boolean</code>
     * [.isVisible()](#LookupField+isVisible) ⇒ <code>Boolean</code>
-    * [.setFormat(format)](#LookupField+setFormat) ⇒ [<code>LookupField</code>](#LookupField)
-    * [.setSearchable(searchable)](#LookupField+setSearchable) ⇒ [<code>LookupField</code>](#LookupField)
-    * [.setTitleText(titleText)](#LookupField+setTitleText) ⇒ [<code>LookupField</code>](#LookupField)
-    * [.setVisible(visible)](#LookupField+setVisible) ⇒ [<code>LookupField</code>](#LookupField)
-    * [.setvalueListName(valueListName)](#LookupField+setvalueListName) ⇒ [<code>LookupField</code>](#LookupField)
-    * [.dataProvider](#LookupField+dataProvider) : <code>String</code>
-    * [.format](#LookupField+format) : <code>String</code>
-    * [.searchable](#LookupField+searchable) : <code>Boolean</code>
-    * [.titleText](#LookupField+titleText) : <code>String</code>
-    * [.valueListName](#LookupField+valueListName) : <code>String</code>
-    * [.visible](#LookupField+visible) : <code>Boolean</code>
+    * [.setFormat(f)](#LookupField+setFormat) ⇒ [<code>LookupField</code>](#LookupField)
+    * [.setSearchable(b)](#LookupField+setSearchable) ⇒ [<code>LookupField</code>](#LookupField)
+    * [.setTitleText(txt)](#LookupField+setTitleText) ⇒ [<code>LookupField</code>](#LookupField)
+    * [.setVisible(b)](#LookupField+setVisible) ⇒ [<code>LookupField</code>](#LookupField)
+    * [.setvalueListName(vl)](#LookupField+setvalueListName) ⇒ [<code>LookupField</code>](#LookupField)
     * [new LookupField(lookup, dataProvider)](#new_LookupField_new)
 
 
@@ -207,112 +201,70 @@ Indicates if this field should be displayed
 
 <a name="LookupField+setFormat"></a>
 
-### lookupField.setFormat(format) ⇒ [<code>LookupField</code>](#LookupField)
+### lookupField.setFormat(f) ⇒ [<code>LookupField</code>](#LookupField)
 Sets the display format for this field
 
 
 
 | Param | Type |
 | --- | --- |
-| format | <code>String</code> | 
+| f | <code>String</code> | 
 
 
 * * *
 
 <a name="LookupField+setSearchable"></a>
 
-### lookupField.setSearchable(searchable) ⇒ [<code>LookupField</code>](#LookupField)
+### lookupField.setSearchable(b) ⇒ [<code>LookupField</code>](#LookupField)
 Indicates if this field is searchable
 
 
 
 | Param | Type | Description |
 | --- | --- | --- |
-| searchable | <code>Boolean</code> | True to make searchable. False to make display-only |
+| b | <code>Boolean</code> | True to make searchable. False to make display-only |
 
 
 * * *
 
 <a name="LookupField+setTitleText"></a>
 
-### lookupField.setTitleText(titleText) ⇒ [<code>LookupField</code>](#LookupField)
+### lookupField.setTitleText(txt) ⇒ [<code>LookupField</code>](#LookupField)
 Sets the display text for this field
 
 
 
 | Param | Type |
 | --- | --- |
-| titleText | <code>String</code> | 
+| txt | <code>String</code> | 
 
 
 * * *
 
 <a name="LookupField+setVisible"></a>
 
-### lookupField.setVisible(visible) ⇒ [<code>LookupField</code>](#LookupField)
+### lookupField.setVisible(b) ⇒ [<code>LookupField</code>](#LookupField)
 Sets this field's visibility in the lookup form
 
 
 
 | Param | Type |
 | --- | --- |
-| visible | <code>Boolean</code> | 
+| b | <code>Boolean</code> | 
 
 
 * * *
 
 <a name="LookupField+setvalueListName"></a>
 
-### lookupField.setvalueListName(valueListName) ⇒ [<code>LookupField</code>](#LookupField)
+### lookupField.setvalueListName(vl) ⇒ [<code>LookupField</code>](#LookupField)
 Sets the valuelist to use to display this field
 
 
 
 | Param | Type |
 | --- | --- |
-| valueListName | <code>String</code> | 
-
-
-* * *
-
-<a name="LookupField+dataProvider"></a>
-
-### lookupField.dataProvider : <code>String</code>
-
-
-* * *
-
-<a name="LookupField+format"></a>
-
-### lookupField.format : <code>String</code>
-
-
-* * *
-
-<a name="LookupField+searchable"></a>
-
-### lookupField.searchable : <code>Boolean</code>
-
-
-* * *
-
-<a name="LookupField+titleText"></a>
-
-### lookupField.titleText : <code>String</code>
-
-
-* * *
-
-<a name="LookupField+valueListName"></a>
-
-### lookupField.valueListName : <code>String</code>
-
-
-* * *
-
-<a name="LookupField+visible"></a>
-
-### lookupField.visible : <code>Boolean</code>
+| vl | <code>String</code> | 
 
 
 * * *
