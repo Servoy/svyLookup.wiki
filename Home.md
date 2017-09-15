@@ -7,6 +7,8 @@ This module provides an out-of-the-box grid implementation, but is also extensib
 
 ## Example
 
+![Example Look-Up](https://content.screencast.com/users/sean-t-devlin/folders/Jing/media/79ddee0c-e68e-43dd-bd36-d18f21812ea5/2017-09-15_1025.png)
+
 `
  
     // create lookup object
@@ -36,4 +38,3 @@ This module provides an out-of-the-box grid implementation, but is also extensib
 	var initialValue = application.getValueListDisplayValue(elements.productID.getValueListName(),selectedProductID);
 	lookupObj.showPopUp(onSelect,component,null,null,initialValue);`
 
-![Example Look-Up](https://www.screencast.com/t/Vr4FOvezi)
