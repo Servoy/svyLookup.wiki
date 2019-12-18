@@ -49,9 +49,9 @@ The selected record can be handled in a callback.
 
 ### Handle selection in callback
 ```
-	function onSelect(record){
-		if(record){
-			selectedProductID = record.productid
+	function onSelect(records, values, lookup){
+		if(records && records[0]){
+			selectedProductID = record[0].productid
 		}
 	}
 ```
