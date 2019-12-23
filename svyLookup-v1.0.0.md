@@ -1,3 +1,9 @@
+## Reference Guides
+
+* [**API Documentation v1.0.0**](https://github.com/Servoy/svyLookup/wiki/API-Documentation-v1.0.0)
+* [**Base Form svyLookupTable v1.0.0**](https://github.com/Servoy/svyLookup/wiki/Base-Form---svyLookupTable)
+* [**Base Form AbstractLookup v1.0.0**](https://github.com/Servoy/svyLookup/wiki/Base-Form---AbstractLookup-v1.0.0)
+
 ## Overview
 
 The svyLookup module provides a UX pattern for quickly finding and returning a record.
