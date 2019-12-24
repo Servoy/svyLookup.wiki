@@ -13,7 +13,6 @@
   - [Create Lookup from Custom Query](#create-lookup-from-custom-query)
   - [Restore Selection](#restore-selection)
   - [Lookup Templates](#lookup-templates)
-* [Custom Lookup Templates](#custom-lookup-templates)
 
 ## Overview
 
