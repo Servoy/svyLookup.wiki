@@ -89,29 +89,40 @@ For multi-selection simply set the MultiSelect flag to true
 
 ```
 
+![Example Look-Up Multi-Select](https://content.screencast.com/users/paronne/folders/Jing/media/fc1ea93e-1908-42ee-8e51-46bda88444ec/2019-12-24_1314.png)
+
 ### Lookup Types
 
 The Lookup can be shown as a PopUp, Modal and Non-Modal Window; PopUp and Window can be customized to best suit your experience.
 
+Show as Default Popup
 ```
 	// show as PopUp
 	lookupObj.showPopUp(onSelect, target, width, height)
 	popup.showBackdrop(true)
 	popup.show()
+```
 
+Show as Custom PopUp
+```
 	// show as custom PopUp
 	var popup = lookupObj.createPopup(onSelect)
 	popup.show();
+```
 
+Show as Default Modal Dialog
+```
 	// show as Modal Dialog, selected records are directly returned as result
 	var records = lookupObj.showModalWindow();
+```
 
+Show as Custom Dialog
+```
 	// show as custom non modal dialog
 	var win = lookupObj.createWindow(x, y, width, height, JSWindow.DIALOG)
 	win.undecorated = false;
 	win.title = "Product Lookup"
 	lookupObj.showWindow(win, onSelect)
-
 ```
 
 ### Lookup DataProvider
@@ -184,11 +195,68 @@ Optionally custom parameters can be added to the lookup object; custom parameter
 
 ```
 
-### Filter Lookup Records
+### Filter Lookup List
+
+You would like to be able to filter the data shown in the lookup list; you can filter the data by creating the lookup object with a filtered Foundset.
+
+```
+	// filter product foundset with unitprice > 30
+	var filteredFS = datasources.db.example_data.products.getFoundSet();
+	filteredFS.addFoundSetFilterParam("unitprice",">","30","unitprice");
+	filteredFS.sort("unitprice desc");
+	filteredFS.loadAllRecords();
+
+	// create lookup object with filtered foundset
+	var lookupObj = scopes.svyLookup.createLookup(filteredFS);
+```
 
 ### Create Lookup from Valuelist
 
+Is possible to show in a lookup the same items of a Servoy Valuelist; to do so you can create a lookup from a _custom_ or _table_ valuelist; the lookup will show the displayValues and return the selected realValues into the _values_ argument of the select callback.
+
+NOTE: Valuelist cannot be based on a database _relation_ or a _global_ method.<br/>
+Custom valuelists can show up to **500** items in lookup.
+
+```
+// create the lookup using the valuelist productsTable
+var lookupObj = scopes.svyLookup.createValueListLookup("productsTable", "Product");
+
+// show the lookup
+lookupObj .showPopUp(onSelect, elements.productid);
+
+// handle selection
+function onSelect(records, values, lookup) {
+	var selectedLookupValues = values.length ? values[0] : null;
+}
+```
+
 ### Create Lookup from Custom Query
+
+Is also possible to create a lookup directly from a custom query.
+
+```
+    //distinct query for the value
+    var qbSelect = datasources.db.example_data.order_details.createSelect();
+    qbSelect.result.add(qbSelect.joins.order_details_to_products.columns.productname, "productname");
+    qbSelect.result.add(qbSelect.columns.productid, "productid");
+    qbSelect.result.distinct = true;
+    qbSelect.sort.add(qbSelect.joins.order_details_to_products.columns.productname);
+
+    //create lookup and set form provider
+    var lookupObj = scopes.svyLookup.createQueryLookup(qbSelect, 'ordered_products');
+    
+    //set proper header title for field
+    var lookupField = lookupObj .getField(0);
+    lookupField.setTitleText("Product");
+    
+    // show the lookup
+    lookupObj.showPopUp(onSelect, elements.productid);
+
+    // handle selection
+    function onSelect(records, values, lookup) {
+	var selectedLookupValues = records.length ? records[0].productid : null;
+    }
+```
 
 ### Lookup Templates
 
