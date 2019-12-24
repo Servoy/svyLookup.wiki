@@ -149,6 +149,7 @@ Example of Lookup DataProvider using non-modal window.
 
 	// add lookup field
 	lookupObj.addField('productname').setTitleText('Product');
+
 	// show lookup
 	lookupObj.showPopUp(onSelect, elements.productid);
 
@@ -168,7 +169,8 @@ Optionally custom parameters can be added to the lookup object; custom parameter
 ```
 	// create lookup object
 	var lookupObj = scopes.svyLookup.createLookup(datasources.db.example_data.products.getDataSource());
-	lookupObj.setLookupDataProvider("productname");	
+	lookupObj.setLookupDataProvider("productname");
+
 	// custom param, define to which dataprovider the lookup result should be assigned
 	lookupObj.addParam({resultDataProvider: "productfk"});
 	lookupObj.showPopUp(onSelect, elements.productfk);
