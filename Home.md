@@ -326,4 +326,5 @@ The template to be used in lookup can be set with the method setLookupForm.
 	lookupObj.setLookupForm(forms.svyLookupNGTableMulti);
 
 ```
-## Custom Lookup Templates
+
+You can also use your custom lookup templates using the _setLookupForm_ method; check the wiki page [Custom Templates](https://github.com/Servoy/svyLookup/wiki/Custom-Templates) to learn how to create a custom template.
