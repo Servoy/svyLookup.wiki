@@ -1,3 +1,20 @@
+
+* [Overview](#overview)
+  - [Example](#example)
+* [Quick Start](#quick-start)
+  - [Show Lookup](#show-lookup)
+  - [Handle selection in callback](#handle-selection-in-callback)
+  - [Multi Select Lookup](#multi-select-lookup)
+  - [Lookup Types](#lookup-types)
+  - [Lookup DataProvider](#lookup-dataprovider)
+  - [Lookup Parameters](#Lookup Parameters)
+  - [Filter Lookup List](#filter-lookup-list)
+  - [Create Lookup from Valuelist](#create-lookup-from-valuelist)
+  - [Create Lookup from Custom Query](#create-lookup-from-custom-query)
+  - [Restore Selection](#restore-selection)
+  - [Lookup Templates](#lookup-templates)
+* [Custom Lookup Templates](#custom-lookup-templates)
+
 ## Overview
 
 The svyLookup module provides a UX pattern for quickly finding and returning records within PopUp or Dialogs.
@@ -175,7 +192,7 @@ Example of Lookup DataProvider using non-modal window.
 
 ### Lookup Parameters
 
-Optionally custom parameters can be added to the lookup object; custom parameters can be retrieved in the selection callback from the lookup argument. Note that custom parameters do not have any effect to the lookup itself, are simply used to passed additional information to the selection callback.
+Optionally custom parameters can be added to the lookup object; custom parameters can be retrieved in the selection callback from the lookup argument. Note that custom parameters do not have any effect to the lookup itself, are simply used to pass additional information to the selection callback.
 
 ```
 	// create lookup object
