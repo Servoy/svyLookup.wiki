@@ -7,7 +7,7 @@
   - [Multi Select Lookup](#multi-select-lookup)
   - [Lookup Types](#lookup-types)
   - [Lookup DataProvider](#lookup-dataprovider)
-  - [Lookup Parameters](#Lookup Parameters)
+  - [Lookup Parameters](#lookup-parameters)
   - [Filter Lookup List](#filter-lookup-list)
   - [Create Lookup from Valuelist](#create-lookup-from-valuelist)
   - [Create Lookup from Custom Query](#create-lookup-from-custom-query)
@@ -80,6 +80,9 @@ When the lookup is shown as a non-modal dialog, the selected records are returne
 ```
 
 ### Handle selection in callback
+
+The selected records are returned in the selection callback; if the lookup DataProvider has been set the selected values will also be returned in the callback.
+
 ```
 
 	/**
@@ -88,8 +91,11 @@ When the lookup is shown as a non-modal dialog, the selected records are returne
 	 * @param {scopes.svyLookup.Lookup} lookup the original lookup object
 	 */
 	function onSelect(records, values, lookup){
-		if(records && records[0]){
+		if (records && records.length){
 			selectedProductID = records[0].productid;
+		} else if (records && !records.length) {
+			// if records array is empty no value has been selected
+			selectedProductID = null;
 		}
 	}
 ```
