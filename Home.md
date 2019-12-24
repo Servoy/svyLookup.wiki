@@ -258,6 +258,47 @@ Is also possible to create a lookup directly from a custom query.
     }
 ```
 
+### Restore Selection
+
+In case of multi select lookup is a common requirement to keep the last selected items in lookup, so the second time the user will access to the lookup he can still keep his latest selection. If you re-use the same lookup object will remember the last selection; if you instantiate a new lookup object instead will have a clear state with no selection.
+<br/>
+Is possible to restore the last selection programmatically by using the lookup APIs _setSelectedRecords(records)_, _setSelectedPks(pks)_ or _setSelectedValues(values)_; the latter can be used only if a Lookup DataProvider has been set.
+<br/>
+Restoring the last selection is particularly useful to restore user's selection after a new login session.
+
+NOTE: restoring the selection is applicable only for multi select lookup.
+
+```
+	// create lookup object
+	var lookupObj = scopes.svyLookup.createLookup(datasources.db.example_data.products.getDataSource());
+        lookupObj.setSelectedPks([3,10,34]);
+```
+
 ### Lookup Templates
 
+The module provides out-of-the-box grid implementation templates, but is also extensible to allow for other UI types and templates. Every template offers a custom implementation as a Servoy Form extending the abstract form _AbstractLookup_ 
+It provides 4 out-of-the-box templates
+
+* svyLookupTable : Default template with single selection table. The Table in lookup form is based on the Servoy Extra Table component.
+* svyLookupNGTable : Variant of the single selection table build with the NG Grid
+* svyLookupTableMulti : Default template with multi selection table. The Table in lookup form is based on the Servoy Extra Table component
+* svyLookupNGTableMulti : Variant of the multi selection table build with the NG Grid
+
+The template to be used in lookup can be set with the method setLookupForm.
+
+```       
+	// create lookup object
+	var lookupObj = scopes.svyLookup.createLookup(datasources.db.example_data.products.getDataSource());
+	
+	// set template
+	lookupObj.setLookupForm(forms.svyLookupNGTable);
+
+	// create multi-select lookup object
+	var lookupObj = scopes.svyLookup.createLookup(datasources.db.example_data.products.getDataSource());
+	lookupObj.setMultiSelect(true);
+
+	// set multi-select template
+	lookupObj.setLookupForm(forms.svyLookupNGTableMulti);
+
+```
 ## Custom Lookup Templates
