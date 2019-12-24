@@ -89,6 +89,31 @@ For multi-selection simply set the MultiSelect flag to true
 
 ```
 
+### Lookup Types
+
+The Lookup can be shown as a PopUp, Modal and Non-Modal Window; PopUp and Window can be customized to best suit your experience.
+
+```
+	// show as PopUp
+	lookupObj.showPopUp(onSelect, target, width, height)
+	popup.showBackdrop(true)
+	popup.show()
+
+	// show as custom PopUp
+	var popup = lookupObj.createPopup(onSelect)
+	popup.show();
+
+	// show as Modal Dialog, selected records are directly returned as result
+	var records = lookupObj.showModalWindow();
+
+	// show as custom non modal dialog
+	var win = lookupObj.createWindow(x, y, width, height, JSWindow.DIALOG)
+	win.undecorated = false;
+	win.title = "Product Lookup"
+	lookupObj.showWindow(win, onSelect)
+
+```
+
 ### Lookup DataProvider
 
 The Lookup DataProvider can be optional set to get direct access to the desired selected values for a quicker access to the desired selection. If the Lookup is shown as a modal window, which directly returns the selection instead of triggering a callback, the selected values will be returned instead of the selected records.
@@ -137,6 +162,25 @@ Example of Lookup DataProvider using non-modal window.
 ```
 
 ### Lookup Parameters
+
+Optionally custom parameters can be added to the lookup object; custom parameters can be retrieved in the selection callback from the lookup argument. Note that custom parameters do not have any effect to the lookup itself, are simply used to passed additional information to the selection callback.
+
+```
+	// create lookup object
+	var lookupObj = scopes.svyLookup.createLookup(datasources.db.example_data.products.getDataSource());
+	lookupObj.setLookupDataProvider("productname");	
+	// custom param, define to which dataprovider the lookup result should be assigned
+	lookupObj.addParam({resultDataProvider: "productfk"});
+	lookupObj.showPopUp(onSelect, elements.productfk);
+
+	function onSelect(records, values, lookup) {
+		if (values && values.length) {
+			var resultDataProvider = lookup.getParams()[0].resultDataProvider;
+			foundset[resultDataProvider] = values[0];
+		}
+	}
+
+```
 
 ### Filter Lookup Records
 
