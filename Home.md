@@ -120,15 +120,14 @@ The Lookup can be shown as a PopUp, Modal and Non-Modal Window; PopUp and Window
 Show as Default Popup
 ```
 	// show as PopUp
-	lookupObj.showPopUp(onSelect, target, width, height)
-	popup.showBackdrop(true)
-	popup.show()
+	lookupObj.showPopUp(onSelect, target, width, height);
 ```
 
 Show as Custom PopUp
 ```
 	// show as custom PopUp
-	var popup = lookupObj.createPopup(onSelect)
+	var popup = lookupObj.createPopup(onSelect);
+	popup.showBackdrop(true);
 	popup.show();
 ```
 
