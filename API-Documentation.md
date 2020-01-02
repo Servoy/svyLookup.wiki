@@ -33,56 +33,28 @@ Custom Valuelists can show up to <strong>500</strong> items in lookup.</p>
     * [.clearParams()](#Lookup+clearParams)
     * [.clearSelectedRecords()](#Lookup+clearSelectedRecords)
     * [.createPopUp(callback, [initialValue])](#Lookup+createPopUp) ⇒ <code>plugins.window.FormPopup</code>
-        * [~lookupForm](#Lookup+createPopUp..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-        * [~thisInstance](#Lookup+createPopUp..thisInstance) : <code>scopes.svyLookup.Lookup</code>
     * [.createWindow([x], [y], [width], [height], [jsWindowType])](#Lookup+createWindow) ⇒ <code>JSWindow</code>
-        * [~lookupForm](#Lookup+createWindow..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-        * [~runtimeForm](#Lookup+createWindow..runtimeForm) : <code>scopes.svyLookup.Lookup</code>
     * [.getDataSource()](#Lookup+getDataSource) ⇒ <code>String</code>
-        * [~ds](#Lookup+getDataSource..ds) : <code>String</code>
-    * [.getDisplayField()](#Lookup+getDisplayField) ⇒ <code>String</code>
     * [.getField(index)](#Lookup+getField) ⇒ [<code>LookupField</code>](#new_LookupField_new)
     * [.getFieldCount()](#Lookup+getFieldCount) ⇒ <code>Number</code>
     * [.getFoundSet()](#Lookup+getFoundSet) ⇒ <code>JSFoundSet</code>
-        * [~ds](#Lookup+getFoundSet..ds) : <code>String</code>
-        * [~fs](#Lookup+getFoundSet..fs) : <code>JSFoundSet</code>
-        * [~record](#Lookup+getFoundSet..record) : <code>JSRecord</code>
     * [.getLookupDataProvider()](#Lookup+getLookupDataProvider) ⇒ <code>String</code>
     * [.getLookupForm()](#Lookup+getLookupForm) ⇒ <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-        * [~lookupForm](#Lookup+getLookupForm..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
     * [.getParams()](#Lookup+getParams) ⇒ <code>Array</code>
     * [.getSelectedRecords()](#Lookup+getSelectedRecords) ⇒ <code>[ &#x27;Array&#x27; ].&lt;JSRecord&gt;</code>
-        * [~ds](#Lookup+getSelectedRecords..ds) : <code>String</code>
     * [.getSelectedValues()](#Lookup+getSelectedValues) ⇒ <code>[ &#x27;Array&#x27; ].&lt;JSRecord&gt;</code>
     * [.removeField(index)](#Lookup+removeField)
     * [.removeParam(index)](#Lookup+removeParam)
     * [.removeSelectedRecord(record)](#Lookup+removeSelectedRecord)
-    * [.setDisplayField(displayField)](#Lookup+setDisplayField) ⇒ <code>String</code>
     * [.setLookupDataProvider(dataProvider)](#Lookup+setLookupDataProvider)
     * [.setLookupForm(lookupForm)](#Lookup+setLookupForm)
     * [.setMultiSelect(multiSelect)](#Lookup+setMultiSelect) ⇒ [<code>Lookup</code>](#Lookup)
     * [.setSelectedPks(pks)](#Lookup+setSelectedPks)
     * [.setSelectedRecords(records)](#Lookup+setSelectedRecords)
     * [.setSelectedValues(values)](#Lookup+setSelectedValues)
-        * [~dataSource](#Lookup+setSelectedValues..dataSource) : <code>String</code>
     * [.showModalWindow([callback], [x], [y], [width], [height], [initialValue])](#Lookup+showModalWindow) ⇒ <code>Array.&lt;JSRecord&gt;</code> \| <code>Array.&lt;(String\|Date\|Number)&gt;</code>
-        * [~lookupForm](#Lookup+showModalWindow..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-        * [~thisInstance](#Lookup+showModalWindow..thisInstance) : <code>scopes.svyLookup.Lookup</code>
     * [.showPopUp(callback, target, [width], [height], [initialValue])](#Lookup+showPopUp)
-        * [~lookupForm](#Lookup+showPopUp..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-        * [~thisInstance](#Lookup+showPopUp..thisInstance) : <code>scopes.svyLookup.Lookup</code>
     * [.showWindow(win, [callback], [initialValue])](#Lookup+showWindow) ⇒ <code>Array.&lt;JSRecord&gt;</code> \| <code>Array.&lt;(String\|Date\|Number)&gt;</code>
-        * [~lookupForm](#Lookup+showWindow..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-        * [~thisInstance](#Lookup+showWindow..thisInstance) : <code>scopes.svyLookup.Lookup</code>
-    * [.dataSource](#Lookup+dataSource) : <code>Object</code>
-    * [.displayField](#Lookup+displayField) : <code>String</code>
-    * [.fields](#Lookup+fields) : [<code>[ &#x27;Array&#x27; ].&lt;LookupField&gt;</code>](#new_LookupField_new)
-    * [.header](#Lookup+header) : <code>String</code>
-    * [.lookupDataprovider](#Lookup+lookupDataprovider) : <code>String</code>
-    * [.lookupFormProvider](#Lookup+lookupFormProvider) : <code>String</code>
-    * [.multiSelect](#Lookup+multiSelect) : <code>Boolean</code>
-    * [.params](#Lookup+params) : <code>Array</code>
-    * [.selectedPks](#Lookup+selectedPks) : <code>[ &#x27;Array&#x27; ].&lt;Array.&lt;Object&gt;&gt;</code>
     * [new Lookup(datasource)](#new_Lookup_new)
 
 
@@ -193,25 +165,6 @@ Creates and returns a Popup Form to be used to show the lookup
 | [initialValue] | <code>String</code> | And initial value to show in the search |
 
 
-* [.createPopUp(callback, [initialValue])](#Lookup+createPopUp) ⇒ <code>plugins.window.FormPopup</code>
-    * [~lookupForm](#Lookup+createPopUp..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-    * [~thisInstance](#Lookup+createPopUp..thisInstance) : <code>scopes.svyLookup.Lookup</code>
-
-
-* * *
-
-<a name="Lookup+createPopUp..lookupForm"></a>
-
-#### createPopUp~lookupForm : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-
-
-* * *
-
-<a name="Lookup+createPopUp..thisInstance"></a>
-
-#### createPopUp~thisInstance : <code>scopes.svyLookup.Lookup</code>
-
-
 * * *
 
 <a name="Lookup+createWindow"></a>
@@ -229,48 +182,12 @@ Creates and returns a Popup Form to be used to show the lookup
 | [jsWindowType] | <code>Number</code> | Type of window; should be an option of JSWindow, Default JSWindow.MODAL_DIALOG |
 
 
-* [.createWindow([x], [y], [width], [height], [jsWindowType])](#Lookup+createWindow) ⇒ <code>JSWindow</code>
-    * [~lookupForm](#Lookup+createWindow..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-    * [~runtimeForm](#Lookup+createWindow..runtimeForm) : <code>scopes.svyLookup.Lookup</code>
-
-
-* * *
-
-<a name="Lookup+createWindow..lookupForm"></a>
-
-#### createWindow~lookupForm : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-
-
-* * *
-
-<a name="Lookup+createWindow..runtimeForm"></a>
-
-#### createWindow~runtimeForm : <code>scopes.svyLookup.Lookup</code>
-
-
 * * *
 
 <a name="Lookup+getDataSource"></a>
 
 ### lookup.getDataSource() ⇒ <code>String</code>
 Gets the data source for this Lookup object
-
-
-
-* * *
-
-<a name="Lookup+getDataSource..ds"></a>
-
-#### getDataSource~ds : <code>String</code>
-
-
-* * *
-
-<a name="Lookup+getDisplayField"></a>
-
-### lookup.getDisplayField() ⇒ <code>String</code>
-What this is used for ?
-get display field to the lookup object
 
 
 
@@ -306,33 +223,6 @@ Gets the foundset for this Lookup object.
 
 
 
-* [.getFoundSet()](#Lookup+getFoundSet) ⇒ <code>JSFoundSet</code>
-    * [~ds](#Lookup+getFoundSet..ds) : <code>String</code>
-    * [~fs](#Lookup+getFoundSet..fs) : <code>JSFoundSet</code>
-    * [~record](#Lookup+getFoundSet..record) : <code>JSRecord</code>
-
-
-* * *
-
-<a name="Lookup+getFoundSet..ds"></a>
-
-#### getFoundSet~ds : <code>String</code>
-
-
-* * *
-
-<a name="Lookup+getFoundSet..fs"></a>
-
-#### getFoundSet~fs : <code>JSFoundSet</code>
-
-
-* * *
-
-<a name="Lookup+getFoundSet..record"></a>
-
-#### getFoundSet~record : <code>JSRecord</code>
-
-
 * * *
 
 <a name="Lookup+getLookupDataProvider"></a>
@@ -349,13 +239,6 @@ Gets the lookup dataprovider
 ### lookup.getLookupForm() ⇒ <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
 Returns the Lookup form instance used
 
-
-
-* * *
-
-<a name="Lookup+getLookupForm..lookupForm"></a>
-
-#### getLookupForm~lookupForm : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
 
 
 * * *
@@ -392,13 +275,6 @@ function onSelect(records, values, lookup) {
 Returns the selected records for the lookup object
 Can be used to know which records have been previously selected by the user for this lookup
 
-
-
-* * *
-
-<a name="Lookup+getSelectedRecords..ds"></a>
-
-#### getSelectedRecords~ds : <code>String</code>
 
 
 * * *
@@ -453,21 +329,6 @@ Removes the given record from the list of selected records
 | Param | Type |
 | --- | --- |
 | record | <code>JSRecord</code> | 
-
-
-* * *
-
-<a name="Lookup+setDisplayField"></a>
-
-### lookup.setDisplayField(displayField) ⇒ <code>String</code>
-What this is used for ?
-Set display field to the lookup object
-
-
-
-| Param | Type | Description |
-| --- | --- | --- |
-| displayField | <code>String</code> | Display dataprovider to be used for Multi Lookup Popup |
 
 
 * * *
@@ -599,13 +460,6 @@ Can be used to restore the user's selection from a previous user's session
 
 * * *
 
-<a name="Lookup+setSelectedValues..dataSource"></a>
-
-#### setSelectedValues~dataSource : <code>String</code>
-
-
-* * *
-
 <a name="Lookup+showModalWindow"></a>
 
 ### lookup.showModalWindow([callback], [x], [y], [width], [height], [initialValue]) ⇒ <code>Array.&lt;JSRecord&gt;</code> \| <code>Array.&lt;(String\|Date\|Number)&gt;</code>
@@ -622,25 +476,6 @@ Shows the lookup in a modal Window
 | [width] | <code>Number</code> | The width of the lookup. Optional. Default is same as target component |
 | [height] | <code>Number</code> | The height of the lookup. Optional. Default is implementation-specifc. |
 | [initialValue] | <code>String</code> | And initial value to show in the search |
-
-
-* [.showModalWindow([callback], [x], [y], [width], [height], [initialValue])](#Lookup+showModalWindow) ⇒ <code>Array.&lt;JSRecord&gt;</code> \| <code>Array.&lt;(String\|Date\|Number)&gt;</code>
-    * [~lookupForm](#Lookup+showModalWindow..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-    * [~thisInstance](#Lookup+showModalWindow..thisInstance) : <code>scopes.svyLookup.Lookup</code>
-
-
-* * *
-
-<a name="Lookup+showModalWindow..lookupForm"></a>
-
-#### showModalWindow~lookupForm : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-
-
-* * *
-
-<a name="Lookup+showModalWindow..thisInstance"></a>
-
-#### showModalWindow~thisInstance : <code>scopes.svyLookup.Lookup</code>
 
 
 * * *
@@ -661,25 +496,6 @@ Shows the lookup as a Popup Form
 | [initialValue] | <code>String</code> | And initial value to show in the search |
 
 
-* [.showPopUp(callback, target, [width], [height], [initialValue])](#Lookup+showPopUp)
-    * [~lookupForm](#Lookup+showPopUp..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-    * [~thisInstance](#Lookup+showPopUp..thisInstance) : <code>scopes.svyLookup.Lookup</code>
-
-
-* * *
-
-<a name="Lookup+showPopUp..lookupForm"></a>
-
-#### showPopUp~lookupForm : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-
-
-* * *
-
-<a name="Lookup+showPopUp..thisInstance"></a>
-
-#### showPopUp~thisInstance : <code>scopes.svyLookup.Lookup</code>
-
-
 * * *
 
 <a name="Lookup+showWindow"></a>
@@ -695,90 +511,6 @@ Shows the lookup in a Window
 | win | <code>JSWindow</code> | the JSWindow object to show |
 | [callback] | <code>function</code> | The function that will be called when a selection is made; the callback returns the following arguments: {Array<JSRecord>} record, {Array<String|Date|Number>} lookupValue , {Lookup} lookup |
 | [initialValue] | <code>String</code> | And initial value to show in the search |
-
-
-* [.showWindow(win, [callback], [initialValue])](#Lookup+showWindow) ⇒ <code>Array.&lt;JSRecord&gt;</code> \| <code>Array.&lt;(String\|Date\|Number)&gt;</code>
-    * [~lookupForm](#Lookup+showWindow..lookupForm) : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-    * [~thisInstance](#Lookup+showWindow..thisInstance) : <code>scopes.svyLookup.Lookup</code>
-
-
-* * *
-
-<a name="Lookup+showWindow..lookupForm"></a>
-
-#### showWindow~lookupForm : <code>[ &#x27;RuntimeForm&#x27; ].&lt;AbstractLookup&gt;</code>
-
-
-* * *
-
-<a name="Lookup+showWindow..thisInstance"></a>
-
-#### showWindow~thisInstance : <code>scopes.svyLookup.Lookup</code>
-
-
-* * *
-
-<a name="Lookup+dataSource"></a>
-
-### lookup.dataSource : <code>Object</code>
-
-
-* * *
-
-<a name="Lookup+displayField"></a>
-
-### lookup.displayField : <code>String</code>
-
-
-* * *
-
-<a name="Lookup+fields"></a>
-
-### lookup.fields : [<code>[ &#x27;Array&#x27; ].&lt;LookupField&gt;</code>](#new_LookupField_new)
-
-
-* * *
-
-<a name="Lookup+header"></a>
-
-### lookup.header : <code>String</code>
-Sets the lookup form. The lookup form must be an instance of the AbstractLookup form.
-
-
-
-* * *
-
-<a name="Lookup+lookupDataprovider"></a>
-
-### lookup.lookupDataprovider : <code>String</code>
-
-
-* * *
-
-<a name="Lookup+lookupFormProvider"></a>
-
-### lookup.lookupFormProvider : <code>String</code>
-
-
-* * *
-
-<a name="Lookup+multiSelect"></a>
-
-### lookup.multiSelect : <code>Boolean</code>
-
-
-* * *
-
-<a name="Lookup+params"></a>
-
-### lookup.params : <code>Array</code>
-
-
-* * *
-
-<a name="Lookup+selectedPks"></a>
-
-### lookup.selectedPks : <code>[ &#x27;Array&#x27; ].&lt;Array.&lt;Object&gt;&gt;</code>
 
 
 * * *
@@ -849,13 +581,6 @@ function onSelect(records, values, lookup){
 
 </pre>
 ```
-
-* * *
-
-<a name="createLookup..ds"></a>
-
-### createLookup~ds : <code>String</code>
-
 
 * * *
 
@@ -930,13 +655,6 @@ function onSelect(records, values, lookup) {
 }
 </pre>
 ```
-
-* * *
-
-<a name="createValueListLookup..titleTextArray"></a>
-
-### createValueListLookup~titleTextArray : <code>[ &#x27;Array&#x27; ].&lt;String&gt;</code>
-
 
 * * *
 
