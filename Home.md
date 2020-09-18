@@ -235,7 +235,7 @@ You would like to be able to filter the data shown in the lookup list; you can f
 
 Is possible to show in a lookup the same items of a Servoy Valuelist; to do so you can create a lookup from a _custom_ or _table_ valuelist; the lookup will show the displayValues and return the selected realValues into the _values_ argument of the select callback.
 
-**NOTE**: Valuelist cannot be based on a database _relation_ or a _global_ method.<br/>
+**NOTE**: Valuelist cannot be based on a database _relation_.<br/>
 Custom valuelists can show up to **500** items in lookup.
 
 ```
