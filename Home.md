@@ -64,7 +64,7 @@ When the lookup is shown as a non-modal dialog, the selected records are returne
 	lookupObj.addField('discontinued')
 		.setTitleText('Available')
 		.setSearchable(false)
-		.setvalueListName('product_availability');
+		.setValueListName('product_availability');
 		
 	// calculation, non-searchable fields example (if (discontinued) return 'Discontinued' else return 'Available')
 	// lookupObj.addField('isDiscontinued')
