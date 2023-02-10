@@ -1,18 +1,18 @@
 
-* [Overview](#overview)
-  - [Example](#example)
-* [Quick Start](#quick-start)
-  - [Show Lookup](#show-lookup)
-  - [Handle selection in callback](#handle-selection-in-callback)
-  - [Multi Select Lookup](#multi-select-lookup)
-  - [Lookup Types](#lookup-types)
-  - [Lookup DataProvider](#lookup-dataprovider)
-  - [Lookup Parameters](#lookup-parameters)
-  - [Filter Lookup List](#filter-lookup-list)
-  - [Create Lookup from Valuelist](#create-lookup-from-valuelist)
-  - [Create Lookup from Custom Query](#create-lookup-from-custom-query)
-  - [Restore Selection](#restore-selection)
-  - [Lookup Templates](#lookup-templates)
+- [Overview](#overview)
+- [Example](#example)
+- [Quick Start](#quick-start)
+	- [Show Lookup](#show-lookup)
+	- [Handle selection in callback](#handle-selection-in-callback)
+	- [Multi Select Lookup](#multi-select-lookup)
+	- [Lookup Types](#lookup-types)
+	- [Lookup DataProvider](#lookup-dataprovider)
+	- [Lookup Parameters](#lookup-parameters)
+	- [Filter Lookup List](#filter-lookup-list)
+	- [Create Lookup from Valuelist](#create-lookup-from-valuelist)
+	- [Create Lookup from Custom Query](#create-lookup-from-custom-query)
+	- [Restore Selection](#restore-selection)
+	- [Lookup Templates](#lookup-templates)
 
 ## Overview
 
@@ -26,7 +26,7 @@ This **[quick screencast](https://www.screencast.com/t/fxtRsOho)** shows the exa
 
 ## Example
 
-![Example Look-Up](https://content.screencast.com/users/sean-t-devlin/folders/Jing/media/79ddee0c-e68e-43dd-bd36-d18f21812ea5/2017-09-15_1025.png)
+![Example Look-Up](https://github.com/Servoy/svyLookup/wiki/screenshots/lookup.png)
 
 **Key Features**
 
@@ -116,7 +116,7 @@ For multi-selection simply set the MultiSelect flag to true
 
 ```
 
-![Example Look-Up Multi-Select](https://content.screencast.com/users/paronne/folders/Jing/media/fc1ea93e-1908-42ee-8e51-46bda88444ec/2019-12-24_1314.png)
+![Example Look-Up Multi-Select](https://github.com/Servoy/svyLookup/wiki/screenshots/lookup-multi.png)
 
 ### Lookup Types
 

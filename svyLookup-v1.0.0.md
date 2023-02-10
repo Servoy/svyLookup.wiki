@@ -15,7 +15,7 @@ This **[quick screencast](https://www.screencast.com/t/fxtRsOho)** shows the exa
 
 ## Example
 
-![Example Look-Up](https://content.screencast.com/users/sean-t-devlin/folders/Jing/media/79ddee0c-e68e-43dd-bd36-d18f21812ea5/2017-09-15_1025.png)
+![Example Look-Up](https://github.com/Servoy/svyLookup/wiki/screenshots/lookup.png)
 
 ## Example Usage
 
